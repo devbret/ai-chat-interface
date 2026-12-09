@@ -1,0 +1,46 @@
+export const chatEl = document.getElementById("chat");
+export const composer = document.getElementById("composer");
+export const promptEl = document.getElementById("prompt");
+export const sysEl = document.getElementById("system");
+export const streamToggle = document.getElementById("streamToggle");
+export const toolsToggle = document.getElementById("toolsToggle");
+export const sysToggle = document.getElementById("sysToggle");
+export const modelEl = document.getElementById("modelSelect");
+export const tempEl = document.getElementById("temp");
+export const numPredictEl = document.getElementById("numPredict");
+export const numCtxEl = document.getElementById("numCtx");
+
+export const attachBtn = document.getElementById("attachBtn");
+export const fileInput = document.getElementById("fileInput");
+export const attachImageBtn = document.getElementById("attachImageBtn");
+export const imageInput = document.getElementById("imageInput");
+export const attachVideoBtn = document.getElementById("attachVideoBtn");
+export const videoInput = document.getElementById("videoInput");
+export const fileBadge = document.getElementById("fileBadge");
+export const clearFileBtn = document.getElementById("clearFileBtn");
+export const taskInput = document.getElementById("taskInput");
+export const framesInput = document.getElementById("framesInput");
+export const fileStreamToggle = document.getElementById("fileStreamToggle");
+
+export const sendBtn = document.getElementById("sendBtn");
+export const stopBtn = document.getElementById("stopBtn");
+
+export const themeToggle = document.getElementById("themeToggle");
+export const newChatBtn = document.getElementById("newChatBtn");
+export const historyBtn = document.getElementById("historyBtn");
+export const historyPanel = document.getElementById("historyPanel");
+export const historyList = document.getElementById("historyList");
+export const historyCloseBtn = document.getElementById("historyCloseBtn");
+export const historyBackdrop = document.getElementById("historyBackdrop");
+export const historySearch = document.getElementById("historySearch");
+export const exportAllBtn = document.getElementById("exportAllBtn");
+export const importBtn = document.getElementById("importBtn");
+export const importInput = document.getElementById("importInput");
+export const historyFootNote = document.getElementById("historyFootNote");
+export const statsBtn = document.getElementById("statsBtn");
+export const statsModal = document.getElementById("statsModal");
+export const statsBody = document.getElementById("statsBody");
+export const statsCloseBtn = document.getElementById("statsCloseBtn");
+export const statsBackdrop = document.getElementById("statsBackdrop");
+export const scrollBottomBtn = document.getElementById("scrollBottomBtn");
+export const dropOverlay = document.getElementById("dropOverlay");
